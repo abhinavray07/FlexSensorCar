@@ -1,0 +1,25 @@
+# Arduino
+*.hex
+*.eep
+*.elf
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+
+# Large media files (optional - uncomment if files are too large)
+# media/*.mp4
+# media/*.mov
